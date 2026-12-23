@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Maths Grade 4 · Games</title>
+  <link rel="icon" href="data:," />
+  <style>
+    body { margin: 0; min-height: 100vh; background: #1d1530; color: #fff6e4; font-family: Nunito, system-ui, sans-serif; }
+    main { max-width: 980px; margin: 0 auto; padding: 48px 24px; }
+    h1 { font-family: 'Titan One', sans-serif; font-weight: normal; font-size: 56px; margin: 0 0 8px; color: #ffc83d; }
+    p.lead { margin: 0 0 32px; font-size: 20px; font-weight: 800; opacity: .8; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
+    a.card { display: block; text-decoration: none; color: inherit; background: #2a2045; border-radius: 24px; padding: 8px; transition: transform .15s; }
+    a.card:hover { transform: translateY(-4px); }
+    .card .art { height: 150px; border-radius: 16px; background: linear-gradient(#2b1d58, #7a3f86 60%, #ff8a6b); display: grid; place-items: center; font-family: 'Titan One'; font-size: 34px; color: #fff6e4; text-shadow: 0 4px 0 #1d1530; }
+    .card .meta { padding: 14px 12px 10px; }
+    .card h2 { margin: 0; font-size: 22px; font-weight: 900; }
+    .card span { display: inline-block; margin-top: 8px; padding: 3px 12px; border-radius: 99px; background: #ffc83d; color: #1d1530; font-weight: 900; font-size: 14px; }
+    .soon { opacity: .45; pointer-events: none; }
+  </style>
+  <script type="module">
+    import '@fontsource/titan-one';
+    import '@fontsource/nunito/800.css';
+    import '@fontsource/nunito/900.css';
+  </script>
+</head>
+<body>
+  <main>
+    <h1>Maths Arcade</h1>
+    <p class="lead">Cambridge Stage 4 · five games</p>
+    <div class="grid">
+      <a class="card" href="./plank-runner/"><div class="art">PLANK RUNNER</div><div class="meta"><h2>Plank Runner</h2><span>Fractions</span></div></a>
+      <a class="card" href="./rounding-rails/"><div class="art" style="background:linear-gradient(#5fbf5a,#3f8f4e)">ROUNDING RAILS</div><div class="meta"><h2>Rounding Rails</h2><span>Place value</span></div></a>
+      <a class="card" href="./pogo-canyon/"><div class="art" style="background:linear-gradient(#3a1747,#a0395a 55%,#ff8a4c)">POGO CANYON</div><div class="meta"><h2>Pogo Canyon</h2><span>Times tables</span></div></a>
+      <a class="card" href="./deep-dive/"><div class="art" style="background:linear-gradient(#2fc6e0,#14548f)">DEEP DIVE</div><div class="meta"><h2>Deep Dive Sonar</h2><span>Negatives · grids</span></div></a>
+      <a class="card" href="./garden-blocks/"><div class="art" style="background:linear-gradient(#7fd3ff,#78c850 45%,#5aa83e)">GARDEN BLOCKS</div><div class="meta"><h2>Garden Blocks</h2><span>Area · perimeter</span></div></a>
+    </div>
+  </main>
+</body>
+</html>
