@@ -3,38 +3,61 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Maths Grade 4 · Games</title>
+  <title>Maths Arcade</title>
   <link rel="icon" href="data:," />
-  <style>
-    body { margin: 0; min-height: 100vh; background: #1d1530; color: #fff6e4; font-family: Nunito, system-ui, sans-serif; }
-    main { max-width: 980px; margin: 0 auto; padding: 48px 24px; }
-    h1 { font-family: 'Titan One', sans-serif; font-weight: normal; font-size: 56px; margin: 0 0 8px; color: #ffc83d; }
-    p.lead { margin: 0 0 32px; font-size: 20px; font-weight: 800; opacity: .8; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
-    a.card { display: block; text-decoration: none; color: inherit; background: #2a2045; border-radius: 24px; padding: 8px; transition: transform .15s; }
-    a.card:hover { transform: translateY(-4px); }
-    .card .art { height: 150px; border-radius: 16px; background: linear-gradient(#2b1d58, #7a3f86 60%, #ff8a6b); display: grid; place-items: center; font-family: 'Titan One'; font-size: 34px; color: #fff6e4; text-shadow: 0 4px 0 #1d1530; }
-    .card .meta { padding: 14px 12px 10px; }
-    .card h2 { margin: 0; font-size: 22px; font-weight: 900; }
-    .card span { display: inline-block; margin-top: 8px; padding: 3px 12px; border-radius: 99px; background: #ffc83d; color: #1d1530; font-weight: 900; font-size: 14px; }
-    .soon { opacity: .45; pointer-events: none; }
-  </style>
-  <script type="module">
-    import '@fontsource/titan-one';
-    import '@fontsource/nunito/800.css';
-    import '@fontsource/nunito/900.css';
-  </script>
+  <script type="module" src="./home/home.js"></script>
 </head>
 <body>
+  <div class="sky"><div class="symbols" aria-hidden="true"></div></div>
   <main>
-    <h1>Maths Arcade</h1>
-    <p class="lead">Cambridge Stage 4 · five games</p>
+    <header>
+      <div>
+        <h1><span>MATHS</span> ARCADE</h1>
+        <p class="lead">Cambridge Stage 4 · five games</p>
+      </div>
+      <div id="total"><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.6l3.2 6.7 7.3 1-5.3 5.1 1.3 7.3L12 18.2l-6.5 3.5 1.3-7.3L1.5 9.3l7.3-1z"/></svg><b>0/75</b></div>
+    </header>
     <div class="grid">
-      <a class="card" href="./plank-runner/"><div class="art">PLANK RUNNER</div><div class="meta"><h2>Plank Runner</h2><span>Fractions</span></div></a>
-      <a class="card" href="./rounding-rails/"><div class="art" style="background:linear-gradient(#5fbf5a,#3f8f4e)">ROUNDING RAILS</div><div class="meta"><h2>Rounding Rails</h2><span>Place value</span></div></a>
-      <a class="card" href="./pogo-canyon/"><div class="art" style="background:linear-gradient(#3a1747,#a0395a 55%,#ff8a4c)">POGO CANYON</div><div class="meta"><h2>Pogo Canyon</h2><span>Times tables</span></div></a>
-      <a class="card" href="./deep-dive/"><div class="art" style="background:linear-gradient(#2fc6e0,#14548f)">DEEP DIVE</div><div class="meta"><h2>Deep Dive Sonar</h2><span>Negatives · grids</span></div></a>
-      <a class="card" href="./garden-blocks/"><div class="art" style="background:linear-gradient(#7fd3ff,#78c850 45%,#5aa83e)">GARDEN BLOCKS</div><div class="meta"><h2>Garden Blocks</h2><span>Area · perimeter</span></div></a>
+      <a class="card big" href="./plank-runner/" data-game="plank-runner" style="--font:'Titan One';--size:33px;--accent:#ff8a6b;--edge:#b34a3c;--body:#4a2c66">
+        <div class="art"><canvas aria-hidden="true"></canvas><h2 class="title"><span>PLANK</span> RUNNER</h2></div>
+        <div class="info">
+          <p class="line">Bridge the gap. Don't fall short.</p>
+          <div class="facts"><span class="topic">Fractions</span><span class="stars"><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.6l3.2 6.7 7.3 1-5.3 5.1 1.3 7.3L12 18.2l-6.5 3.5 1.3-7.3L1.5 9.3l7.3-1z"/></svg><b>0/15</b></span></div>
+          <span class="play">Play</span>
+        </div>
+      </a>
+      <a class="card big" href="./rounding-rails/" data-game="rounding-rails" style="--font:'Bungee';--size:30px;--accent:#4fc3ff;--edge:#2a7fb0;--body:#24623a">
+        <div class="art"><canvas aria-hidden="true"></canvas><h2 class="title"><span>ROUNDING</span> RAILS</h2></div>
+        <div class="info">
+          <p class="line">Pick the right track. Fast.</p>
+          <div class="facts"><span class="topic">Place value</span><span class="stars"><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.6l3.2 6.7 7.3 1-5.3 5.1 1.3 7.3L12 18.2l-6.5 3.5 1.3-7.3L1.5 9.3l7.3-1z"/></svg><b>0/15</b></span></div>
+          <span class="play">Play</span>
+        </div>
+      </a>
+      <a class="card" href="./pogo-canyon/" data-game="pogo-canyon" style="--font:'Lilita One';--size:36px;--accent:#ff9a3b;--edge:#b8561a;--body:#5e2142">
+        <div class="art"><canvas aria-hidden="true"></canvas><h2 class="title"><span>POGO</span> CANYON</h2></div>
+        <div class="info">
+          <p class="line">Bounce in multiples. Miss and it’s lava.</p>
+          <div class="facts"><span class="topic">Times tables</span><span class="stars"><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.6l3.2 6.7 7.3 1-5.3 5.1 1.3 7.3L12 18.2l-6.5 3.5 1.3-7.3L1.5 9.3l7.3-1z"/></svg><b>0/15</b></span></div>
+          <span class="play">Play</span>
+        </div>
+      </a>
+      <a class="card" href="./deep-dive/" data-game="deep-dive" style="--font:'Fredoka';--size:33px;--accent:#ffc83d;--edge:#c98a10;--body:#12487c">
+        <div class="art"><canvas aria-hidden="true"></canvas><h2 class="title"><span>DEEP DIVE</span> SONAR</h2></div>
+        <div class="info">
+          <p class="line">Below zero. Off the grid. Find it.</p>
+          <div class="facts"><span class="topic">Negatives · grids</span><span class="stars"><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.6l3.2 6.7 7.3 1-5.3 5.1 1.3 7.3L12 18.2l-6.5 3.5 1.3-7.3L1.5 9.3l7.3-1z"/></svg><b>0/15</b></span></div>
+          <span class="play">Play</span>
+        </div>
+      </a>
+      <a class="card" href="./garden-blocks/" data-game="garden-blocks" style="--font:'Luckiest Guy';--size:35px;--accent:#3ee6a4;--edge:#1f9b6c;--body:#2f6e34">
+        <div class="art"><canvas aria-hidden="true"></canvas><h2 class="title"><span>GARDEN</span> BLOCKS</h2></div>
+        <div class="info">
+          <p class="line">Build the bed. Count the fence.</p>
+          <div class="facts"><span class="topic">Area · perimeter</span><span class="stars"><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.6l3.2 6.7 7.3 1-5.3 5.1 1.3 7.3L12 18.2l-6.5 3.5 1.3-7.3L1.5 9.3l7.3-1z"/></svg><b>0/15</b></span></div>
+          <span class="play">Play</span>
+        </div>
+      </a>
     </div>
   </main>
 </body>
